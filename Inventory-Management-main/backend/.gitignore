@@ -1,0 +1,54 @@
+# ── Python ───────────────────────────────────────────────────
+*.py[cod]
+*$py.class
+*.so
+*.pyo
+*.pyd
+.Python
+
+# Byte-compiled / cache
+__pycache__/
+*.egg-info/
+
+# Distribution
+dist/
+build/
+
+# ── Virtual environment ───────────────────────────────────────
+venv/
+env/
+ENV/
+.venv/
+
+# ── Environment / secrets ─────────────────────────────────────
+# IMPORTANT: .env holds DB credentials — never commit it.
+.env
+.env.*
+!.env.example
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+
+# ── Testing ───────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Type checking ─────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+
+# ── Database files ────────────────────────────────────────────
+*.db
+*.sqlite3
